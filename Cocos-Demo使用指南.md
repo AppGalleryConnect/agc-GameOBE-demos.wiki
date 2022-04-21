@@ -1,5 +1,5 @@
 ## 安装Cocos Dashboard 软件
-本Demo版本基于Cocos Dashboard2.4.7，需要进入[Cocos 下载页面](https://www.cocos.com/creator)，选择2.4.7版本下载并安装，在安装过程中可以跳过Visual C++的安装
+本Demo版本基于Cocos Dashboard 2.4.7，需要进入[Cocos 下载页面](https://www.cocos.com/creator)，选择2.4.7版本下载并安装，在安装过程中可以跳过Visual C++的安装
 ## 安装Cocos Creator
 打开Cocos Dashboard，点击编辑器，点击下载按钮，选择2.4.4版本进行安装
 ![image](https://user-images.githubusercontent.com/20596310/164459404-7f5dd7fa-ec58-4eab-811f-1092f6ab208e.png)
@@ -11,7 +11,7 @@
 ![image](https://user-images.githubusercontent.com/20596310/164460288-72f15a6f-3a66-4384-827b-fe2d13188c3d.png)
 ## 下载并导入联机对战SDK
 在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-web-quickgame-0000001226603167)中下载SDK至本地。
-在demo中的cocos/asserts目录下创建GOBE文件夹，并将文件GOBE.d.ts以及GOBE.js拷贝至demo的GOBE文件夹
+在demo中的cocos/assets目录下创建GOBE文件夹，并将文件GOBE.d.ts以及GOBE.js拷贝至demo的GOBE文件夹
 ![image](https://user-images.githubusercontent.com/20596310/164461343-5cee663c-ceaa-4bc3-b688-b75ac652c263.png)
 ## 配置联机对战配置文件
 在demo的cocos/assets文件夹中有一个config.ts文件，里面的`gameId`、`clientId`、`clientSecret`、`matchCode`参数需要从[AppGalley Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)上进行申请，以下依次进行说明
@@ -92,9 +92,9 @@
 ![image](https://user-images.githubusercontent.com/20596310/164465753-794e8b22-a803-4197-970d-272ca2fbbb0d.png)
 ## Demo项目目录说明
 Demo相关的所有代码，素材，场景都放在assets目录下：
-* cocos/assets/resources:存放图片、视频、音频和其他资源文件。
-* cocos/assets/Scene：存放游戏的场景
-* cocos/assets/Script:存放游戏运行的脚本
-* cocos/assets/GOBE：存放SDK的脚本（该目录需要自行创建）
+* cocos/assets/resources: 存放图片、视频、音频和其他资源文件。
+* cocos/assets/Scene: 存放游戏的场景
+* cocos/assets/Script: 存放游戏运行的脚本
+* cocos/assets/GOBE: 存放SDK的脚本（该目录需要自行创建）
 
 
