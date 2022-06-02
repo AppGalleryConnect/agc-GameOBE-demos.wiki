@@ -1,5 +1,5 @@
 ## 安装Cocos Dashboard 软件
-本Demo版本基于Cocos Dashboard 2.4.7，需要进入[Cocos 下载页面](https://www.cocos.com/creator)，选择2.4.7版本下载并安装，在安装过程中可以跳过Visual C++的安装
+本Demo版本以Cocos Dashboard 2.4.7为示例，您可以进入[Cocos 下载页面](https://www.cocos.com/creator)，选择2.4.7版本下载并安装，在安装过程中可以跳过Visual C++的安装
 ## 安装Cocos Creator
 打开Cocos Dashboard，点击编辑器，点击下载按钮，选择2.4.4版本进行安装
 ![image](https://user-images.githubusercontent.com/20596310/164459404-7f5dd7fa-ec58-4eab-811f-1092f6ab208e.png)
