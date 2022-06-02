@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/20596310/171654821-d93c8d98-b107-48bd-91af-eebff7127ea3.png)
 # 打开工程
 启动时会弹出该窗口，选择Ignore忽略提示
-![image](https://user-images.githubusercontent.com/20596310/171654937-5ec32c41-71a8-4d0e-a8a6-8d5977a35e8d.png)
+![image](https://user-images.githubusercontent.com/20596310/171654937-5ec32c41-71a8-4d0e-a8a6-8d5977a35e8d.png)  
 打开后会看到如图的编辑器界面，打开左下角Asserts->Scene->home文件，则会显示开始界面
 ![image](https://user-images.githubusercontent.com/20596310/171655265-f10b2ac9-c464-4cd1-9a1a-87ce7ea30f37.png)
 # 下载并导入联机对战SDK
@@ -19,8 +19,8 @@
 * 选择我的项目，并在应用列表中选择您的应用，如果您并没有项目和应用的话，可以创建一个空的项目和应用
 ![image](https://user-images.githubusercontent.com/20596310/171657188-b1186fdb-86e5-4e05-8980-d0d89bca8574.png)
 * 在项目设置->常规中包含有appId、ClientId、ClientSecret，其对应关系如图
-![image](https://user-images.githubusercontent.com/20596310/171657837-8928d06a-3240-4f3e-b06c-02fb68c6abe5.png)
-* 在构建中点击游戏服务，里面包含gameSecret，其对应关系如图
+![image](https://user-images.githubusercontent.com/20596310/171663810-8ce31f83-0e35-46ec-8a03-a97f2706e81a.png)
+* 在构建中点击游戏服务，里面包含gameSecret，其对应关系如图  
 ![image](https://user-images.githubusercontent.com/20596310/171658323-6b13b9c8-abc1-4e40-baeb-4f6c98f6d563.png)
 ![image](https://user-images.githubusercontent.com/20596310/171658226-12b62035-d45f-4348-95c7-9e4659897d58.png)
 * 在构建中点击联机对战服务，进入联机对战配置页面
