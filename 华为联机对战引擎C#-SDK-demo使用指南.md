@@ -1,5 +1,5 @@
 # 安装集成开发环境
-联机对战引擎C# SDK，使用C#语言开发，您可以自行选择C#的集成开发环境，包括并不限于Visual Studio、JetBrains Rider、Unity等。本demo以Unity为示例，使用的Unity版本为2021.2.15f1c1，需要进入[下载地址](https://unity.cn/release)下载安装，也可以选择选择使用UnityHub进行下载
+联机对战引擎C# SDK，使用C#语言开发，您可以自行选择C#的集成开发环境，包括并不限于Visual Studio、JetBrains Rider、Unity等。本demo以Unity为示例，使用的Unity版本为2021.2.15f1c1，需要进入[下载地址](https://unity.cn/release)下载安装，也可以选择使用UnityHub进行下载
 ![image](https://user-images.githubusercontent.com/20596310/171653453-ac927950-742b-4f60-bc6c-e114aa8032be.png)
 # 下载联机对战demo
 将[联机对战demo](https://github.com/AppGalleryConnect/agc-GameOBE-demos/tree/main/unity)下载到本地并解压缩
@@ -26,7 +26,78 @@
 * 在构建中点击联机对战服务，进入联机对战配置页面
 ![image](https://user-images.githubusercontent.com/20596310/171658490-5b2765f8-2c3b-40e1-9ed8-7e4a86587a42.png)
 * 点击新建匹配规则，进入匹配规则配置页面
-
+![image](https://user-images.githubusercontent.com/20596310/171662135-228f7067-b8fc-4d11-a5d5-a2fdbff39f71.png)
+* 在匹配规则配置页面中切换脚本模式，并将以下匹配规则复制进脚本模式中，并保存。详细的匹配规则含义以及教程可以参考[联机对战开发指南-规则配置说明一节](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Guides/gameobe-rulesdetails-0000001266021217#section272894717224)
+![image](https://user-images.githubusercontent.com/20596310/171662215-7e458788-65a4-4313-8afe-9e888f4c9ae1.png)
+```json
+{
+  "teams": [
+    {
+      "name": "DemoTestMoreRules",
+      "minPlayers": 2,
+      "maxPlayers": 2,
+      "number": 2
+    }
+  ],
+  "playerParams": [
+    {
+      "name": "level",
+      "type": "number"
+    }
+  ],
+  "matchTeamRules": [
+    {
+      "type": "scope",
+      "expression": "teams.players.level",
+      "values": [
+        [
+          1,
+          10
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "waitRules": [
+        {
+          "waitSeconds": 30,
+          "values": [
+            [
+              1,
+              20
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "matchRoomRules": [
+    {
+      "type": "variance",
+      "expression": "avg(teams.players.level)",
+      "value": 10,
+      "waitRules": [
+        {
+          "waitSeconds": 40,
+          "value": 40
+        }
+      ]
+    }
+  ],
+  "matchTimeOut": 90
+}
+```
+* 返回到列表页面，规则code即为matchCode
+![image](https://user-images.githubusercontent.com/20596310/171662633-ee3e2d46-213a-4a93-b2a1-7f8e9eb9b870.png)
+# 启动demo
+以上参数均配置完成后即可启动demo
+![image](https://user-images.githubusercontent.com/20596310/171662789-c7226df4-07db-4f3b-b4d7-332045146a50.png)
+# Demo项目目录说明
+Demo相关的所有代码，素材，场景都放在Assets目录下
+* Assets/resources：存放图片、视频、音频和其他资源文件。
+* Assets/Scenes：存放游戏的场景
+* Assets/Script：存放游戏运行的脚本
 
 
 
