@@ -1,0 +1,33 @@
+# 安装集成开发环境
+联机对战引擎C# SDK，使用C#语言开发，您可以自行选择C#的集成开发环境，包括并不限于Visual Studio、JetBrains Rider、Unity等。本demo以Unity为示例，使用的Unity版本为2021.2.15f1c1，需要进入[下载地址](https://unity.cn/release)下载安装，也可以选择选择使用UnityHub进行下载
+![image](https://user-images.githubusercontent.com/20596310/171653453-ac927950-742b-4f60-bc6c-e114aa8032be.png)
+# 下载联机对战demo
+将[联机对战demo](https://github.com/AppGalleryConnect/agc-GameOBE-demos/tree/main/unity)下载到本地并解压缩
+# 导入工程
+点击项目，并导入刚才解压缩的目录
+![image](https://user-images.githubusercontent.com/20596310/171654821-d93c8d98-b107-48bd-91af-eebff7127ea3.png)
+# 打开工程
+启动时会弹出该窗口，选择Ignore忽略提示
+![image](https://user-images.githubusercontent.com/20596310/171654937-5ec32c41-71a8-4d0e-a8a6-8d5977a35e8d.png)
+打开后会看到如图的编辑器界面，打开左下角Asserts->Scene->home文件，则会显示开始界面
+![image](https://user-images.githubusercontent.com/20596310/171655265-f10b2ac9-c464-4cd1-9a1a-87ce7ea30f37.png)
+# 下载并导入联机对战SDK
+在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-csharpsdk-0000001297266241)中下载SDK至本地，将解压的plugins文件拷贝至Asserts目录下
+![image](https://user-images.githubusercontent.com/20596310/171656571-fe1d4a14-e08a-472d-9b19-7ade11d1db98.png)
+# 配置联机对战配置文件
+在demo的Asserts文件夹中有一个Config.cs文件，里面的`gameId`、`clientId`、`clientSecret`、`matchCode`、`gameSecret`参数需要从[AppGalley Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)上进行申请，以下依次进行说明
+* 选择我的项目，并在应用列表中选择您的应用，如果您并没有项目和应用的话，可以创建一个空的项目和应用
+![image](https://user-images.githubusercontent.com/20596310/171657188-b1186fdb-86e5-4e05-8980-d0d89bca8574.png)
+* 在项目设置->常规中包含有appId、ClientId、ClientSecret，其对应关系如图
+![image](https://user-images.githubusercontent.com/20596310/171657837-8928d06a-3240-4f3e-b06c-02fb68c6abe5.png)
+* 在构建中点击游戏服务，里面包含gameSecret，其对应关系如图
+![image](https://user-images.githubusercontent.com/20596310/171658323-6b13b9c8-abc1-4e40-baeb-4f6c98f6d563.png)
+![image](https://user-images.githubusercontent.com/20596310/171658226-12b62035-d45f-4348-95c7-9e4659897d58.png)
+* 在构建中点击联机对战服务，进入联机对战配置页面
+![image](https://user-images.githubusercontent.com/20596310/171658490-5b2765f8-2c3b-40e1-9ed8-7e4a86587a42.png)
+* 点击新建匹配规则，进入匹配规则配置页面
+
+
+
+
+
