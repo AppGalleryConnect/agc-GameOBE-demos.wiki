@@ -12,7 +12,7 @@
 打开后会看到如图的编辑器界面，打开左下角Asserts->Scene->home文件，则会显示开始界面
 ![image](https://user-images.githubusercontent.com/20596310/171655265-f10b2ac9-c464-4cd1-9a1a-87ce7ea30f37.png)
 # 下载并导入联机对战SDK
-在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-csharpsdk-0000001297266241)中下载SDK至本地，将解压的plugins文件拷贝至Asserts目录下
+在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-csharpsdk-0000001297266241)中下载SDK至本地，将解压的plugins文件拷贝至Asserts目录下，并按需要剔除其他平台的依赖（Android、Windows_x86、usdk-webGL-release.dll）
 ![image](https://user-images.githubusercontent.com/20596310/171656571-fe1d4a14-e08a-472d-9b19-7ade11d1db98.png)
 # 配置联机对战配置文件
 在demo的Asserts文件夹中有一个Config.cs文件，里面的`gameId`、`clientId`、`clientSecret`、`matchCode`、`gameSecret`参数需要从[AppGalley Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)上进行申请，以下依次进行说明
@@ -90,6 +90,8 @@
 ```
 * 返回到列表页面，规则code即为matchCode
 ![image](https://user-images.githubusercontent.com/20596310/171662633-ee3e2d46-213a-4a93-b2a1-7f8e9eb9b870.png)
+# 配置中文字体
+将C:\Windows\Fonts\STKAITI.TTF目录的字体拷贝至Assets/Font中，并注意更改资源导入带来的guid变更
 # 启动demo
 以上参数均配置完成后即可启动demo
 ![image](https://user-images.githubusercontent.com/20596310/171662789-c7226df4-07db-4f3b-b4d7-332045146a50.png)
