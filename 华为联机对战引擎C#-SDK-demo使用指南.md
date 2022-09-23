@@ -12,7 +12,7 @@
 打开后会看到如图的编辑器界面，打开左下角Asserts->Scene->home文件，则会显示开始界面
 ![image](https://user-images.githubusercontent.com/20596310/171655265-f10b2ac9-c464-4cd1-9a1a-87ce7ea30f37.png)
 # 下载并导入联机对战SDK
-在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-csharpsdk-0000001297266241)中下载SDK至本地，将解压的plugins文件拷贝至Asserts目录下，并按需要剔除其他平台的依赖（Android、Windows_x86、usdk-webGL-release.dll）
+在[华为开发者联盟](https://developer.huawei.com/consumer/cn/doc/development/AppGallery-connect-Library/gameobe-sdkdownload-csharpsdk-0000001297266241)中下载SDK至本地，将解压的plugins文件拷贝至Asserts目录下，并按需要剔除其他平台的依赖
 ![image](https://user-images.githubusercontent.com/20596310/171656571-fe1d4a14-e08a-472d-9b19-7ade11d1db98.png)
 # 配置联机对战配置文件
 在demo的Asserts文件夹中有一个Config.cs文件，里面的`gameId`、`clientId`、`clientSecret`、`matchCode`、`gameSecret`参数需要从[AppGalley Connect](https://developer.huawei.com/consumer/cn/service/josp/agc/index.html#/)上进行申请，以下依次进行说明
