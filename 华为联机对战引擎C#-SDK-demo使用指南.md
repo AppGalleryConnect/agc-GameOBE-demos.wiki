@@ -91,7 +91,7 @@
 * 返回到列表页面，规则code即为matchCode
 ![image](https://user-images.githubusercontent.com/20596310/171662633-ee3e2d46-213a-4a93-b2a1-7f8e9eb9b870.png)
 # 配置中文字体
-将C:\Windows\Fonts\STKAITI.TTF目录的字体拷贝至Assets/Font中，并注意更改资源导入带来的guid变更
+将C:\Windows\Fonts\STKAITI.TTF目录的字体（华文楷体）拷贝至Assets/Font中，导入后修改guid为a2def18d195f54841982ee6138ce6cd0。
 # 启动demo
 以上参数均配置完成后即可启动demo
 ![image](https://user-images.githubusercontent.com/20596310/171662789-c7226df4-07db-4f3b-b4d7-332045146a50.png)
